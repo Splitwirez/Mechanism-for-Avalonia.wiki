@@ -1,7 +1,7 @@
 The `CommandBar` is a context-sensitive container for various actions pertaining to app content.
 
 ### Layers
-`CommandBarLayer`s are used to control which elements in  the `CommandBar` should be shown.
+`CommandBarLayer`s are used to control which elements in  the `CommandBar` should be shown. They have an `IsVisible` property, which can be set explicitly or controlled via `Binding`s. This property governs the visibility of the elements within the `CommandBar` - if any of the layers referenced in an element's `VisibleOnLayers` property have `IsVisible="true"`, the element will be shown. Otherwise, it will be hidden, unless its `VisibleOnLayers` property is not set at all.
 
 
 ### Example
