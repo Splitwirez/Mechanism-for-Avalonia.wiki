@@ -1,3 +1,4 @@
+![CommandBar in action](/ReadmeImages/CommandBar.gif)
 The `CommandBar` is a context-sensitive container for various actions pertaining to app content.
 
 ### Alignment
