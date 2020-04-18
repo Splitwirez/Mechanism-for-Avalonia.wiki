@@ -1,3 +1,4 @@
+![FlyoutButton](/ReadmeImages/FlyoutButton.png)
 The `FlyoutButton` is a simple control, comprised of a Button and a flyout which automatically opens when the Button is clicked.
 
 ### FlyoutContent and FlyoutContentTemplate
