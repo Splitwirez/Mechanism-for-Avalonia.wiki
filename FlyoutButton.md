@@ -1,6 +1,6 @@
-![FlyoutButton](https://raw.githubusercontent.com/Splitwirez/Mechanism-for-Avalonia/master/ReadmeImages/FlyoutButton.png)
-
 The `FlyoutButton` is a simple control, comprised of a Button and a flyout which automatically opens when the Button is clicked.
+
+![FlyoutButton](https://raw.githubusercontent.com/Splitwirez/Mechanism-for-Avalonia/master/ReadmeImages/FlyoutButton.png)
 
 ### FlyoutContent and FlyoutContentTemplate
 The `FlyoutContent` property is used to add content to the `FlyoutButton`'s flyout. The `FlyoutContentTemplate` property acts as a `ContentTemplate` property of sorts for the `FlyoutContent` property.
