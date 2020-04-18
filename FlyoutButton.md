@@ -13,13 +13,13 @@ The `IsChecked` property also represents whether or not the flyout is open.
 
 ### Example
 ```xml
-<mectrl:FlyoutButton x:Name="FlyoutButton" Content="FlyoutButton" FocusOnOpenElement="{Binding ElementName=OkButton}">
-              <mectrl:FlyoutButton.FlyoutContent>
-                <StackPanel Orientation="Vertical" Margin="10" Spacing="10">
-                  <TextBlock Text="Flyout content" FontWeight="Bold"/>
-                  <TextBlock Text="You could also put a ListBox here or something, if needed." TextWrapping="Wrap"/>
-                  <ToggleButton x:Name="OkButton" IsChecked="{Binding !IsChecked, ElementName=FlyoutButton, Mode=TwoWay}">OK</ToggleButton>
-                </StackPanel>
-              </mectrl:FlyoutButton.FlyoutContent>
-            </mectrl:FlyoutButton>
+<mectrl:FlyoutButton xmlns:mectrl="clr-namespace:Mechanism.AvaloniaUI.Controls;assembly=Mechanism.AvaloniaUI" Name="FlyoutButton" Content="FlyoutButton" FocusOnOpenElement="{Binding ElementName=OkButton}">
+	<mectrl:FlyoutButton.FlyoutContent>
+		<StackPanel Orientation="Vertical" Margin="10" Spacing="10">
+			<TextBlock Text="Flyout content" FontWeight="Bold"/>
+			<TextBlock Text="You could also put a ListBox here or something, if needed." TextWrapping="Wrap"/>
+			<ToggleButton Name="OkButton" IsChecked="{Binding !IsChecked, ElementName=FlyoutButton, Mode=TwoWay}">OK</ToggleButton>
+		</StackPanel>
+	</mectrl:FlyoutButton.FlyoutContent>
+</mectrl:FlyoutButton>
 ```
