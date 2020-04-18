@@ -1,6 +1,6 @@
-![CommandBar in action](https://raw.githubusercontent.com/Splitwirez/Mechanism-for-Avalonia/master/ReadmeImages/CommandBar.gif)
-
 The `CommandBar` is a context-sensitive container for various actions pertaining to app content.
+
+![CommandBar in action](https://raw.githubusercontent.com/Splitwirez/Mechanism-for-Avalonia/master/ReadmeImages/CommandBar.gif)
 
 ### Alignment
 The `CommandBar` has a property called `HorizontalItemsAlignment`, which controls the alignment of the controls which are currently visible in the main body of the `CommandBar`. Accepted values are `Left` and `Right`.
