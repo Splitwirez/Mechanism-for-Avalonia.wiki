@@ -10,6 +10,9 @@ The `FlyoutContent` property is used to add content to the `FlyoutButton`'s flyo
 ### FocusOnOpenElement
 The `FocusOnOpenElement` property is used to transfer keyboard focus to an element within the flyout when the flyout is opened. If it is set or bound to an element, that element will receive focus when this occurs. Focus will be shifted back to the `FlyoutButton` itself automatically when the flyout is closed.
 
+### AutoCloseFlyout
+The `AutoCloseFlyout` property controls whether or not the flyout should close after an element within it is clicked.
+
 ### IsChecked
 The `IsChecked` property also represents whether or not the flyout is open.
 
